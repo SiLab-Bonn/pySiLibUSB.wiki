@@ -40,3 +40,9 @@ Information on the libusb library is available "here":https://github.com/libusb/
     ln -s /opt/local/lib/libusb-1.0.dylib /usr/local/lib
     ln -s /opt/local/lib/libusb-1.0.0.dylib /usr/local/lib</code></pre>Run the following command to uninstall libusb:
     <pre>sudo port -f uninstall libusb</pre>
+
+h2. USB 3.0 Support
+
+USB 3.0 is supported on all platforms. Please click "here":https://github.com/libusb/libusb/wiki#Supported_Environments for more details.
+
+Please make sure to update your Windows controller drivers to the latest version. Click "here":https://github.com/libusb/libusb/wiki/Windows#USB_30_Support for more details.
