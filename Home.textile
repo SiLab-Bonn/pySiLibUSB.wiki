@@ -1,0 +1,38 @@
+h1. Welcome
+
+This is the wiki of *pySiLibUSB* - SILAB USB device application programming interface
+
+h1. Support
+
+Please file a new bug report / feature request "here":https://github.com/SiLab-Bonn/pySiLibUSB/issues/new.
+
+h1. Installation
+
+h2. libusb library (https://github.com/libusb/libusb/wiki and http://www.libusb.info/)
+
+* Linux:
+  use package manager to install libusb-1.0-0
+  apt-get install libusb-1.0-0
+
+* Windows:
+  USB Driver: Download Zadig and select USBpix device (USB ID 5312 0200 (Vendor ID, Prduct ID)) and WinUSB driver and press "Install Driver" button (if no device is shown, select Options -> List all devices).
+  Libusb API: Download and extract libusb 1.0.20 (7-Zip required). Copy libusb-1.0.dll (32-bit: \MS32\dll\, 64-bit: \MS64\dll\) into your C:\Windows\System32 directory.
+  Note: Select the driver according to your operating system architecture (e.g. 64-bit driver and 64-bit Python on 64-bit operating system)
+
+* OSX:
+  * Homebrew (http://brew.sh) (recommended):
+    Install homebrew.
+    If necessary, install Xcode and command line tools ("xcode-select --install").
+    Then run
+    brew install libusb
+    to install libusb and to uninstall use:
+    brew uninstall libusb --force
+
+  * MacPorts (http://www.macports.org):
+    sudo port install libusb
+
+    ln -s /opt/local/lib/libusb-1.0.a /usr/local/lib
+    ln -s /opt/local/lib/libusb-1.0.dylib /usr/local/lib
+    ln -s /opt/local/lib/libusb-1.0.0.dylib /usr/local/lib
+    to install libusb and to uninstall use:
+    sudo port -f uninstall libusb
