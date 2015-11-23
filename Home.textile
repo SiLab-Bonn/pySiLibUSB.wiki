@@ -28,8 +28,7 @@ Information on the libusb library is available "here":https://github.com/libusb/
 ** "Homebrew":http://brew.sh (recommended):
     Install homebrew.
     If necessary, install Xcode and the command line tools:
-    <pre>xcode-select &#45;&#45;install</pre>
-    Then run the following command to install libusb:
+    <pre>xcode-select &#45;&#45;install</pre>Then run the following command to install libusb:
     <pre>brew install libusb</pre>Run the following command to uninstall libusb:
     <pre>brew uninstall libusb &#45;&#45;force</pre>
 ** "MacPorts":http://www.macports.org:
