@@ -21,7 +21,7 @@ Information on the libusb library is available "here":https://github.com/libusb/
 **  USB Driver
     Download "Zadig":http://zadig.akeo.ie/ and select USBpix device (USB ID 5312 0200 (Vendor ID, Prduct ID)) and WinUSB driver and press "Install Driver" button (if no device is shown, select Options -> List all devices).
 **  Libusb API
-    Download and extract "libusb 1.0.20":http://sourceforge.net/projects/libusb/files/libusb-1.0/libusb-1.0.20/libusb-1.0.20.7z/download ("7-Zip":http://7-zip.org/ required). Copy libusb-1.0.dll (32-bit: \MS32\dll\, 64-bit: \MS64\dll\) into your C:\Windows\System32 directory.
+    Download and extract "libusb 1.0.21":https://sourceforge.net/projects/libusb/files/libusb-1.0/libusb-1.0.21/libusb-1.0.21.zip/download. Copy libusb-1.0.dll (32-bit: \MS32\dll\, 64-bit: \MS64\dll\) into your C:\Windows\System32 directory.
     *Note:* Select the driver according to your operating system architecture (e.g. 64-bit driver and 64-bit Python on 64-bit operating system)
 
 * OSX:
